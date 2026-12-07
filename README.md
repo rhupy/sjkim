@@ -41,11 +41,8 @@ I have designed and built every layer of manufacturing IT, **from the machines o
 - Built-in **logistics and manufacturing features**: high-volume grids, reports, barcode/QR/label printing, mobile screens
 - **Built the entire operation myself**: build and deployment pipelines, server setup, development standards and process
 
-### 🏗️ Enterprise MES Implementation `2023 –`
-> Freelance MES engineer
-
-- MES implementation projects for large enterprises, from design and development through on-site rollout
-- Drawing on over a decade of MES experience to turn production, quality and logistics processes into systems
+### 🏗️ Going Freelance `2023 –`
+- Became a freelance developer, bringing years of experience to MES implementation projects at large enterprises
 
 ### 🏭 MetaFactory: Factory Digital Twin Platform `2022`
 > [Metanet Global MetaFactory](https://metanetglobal.com/product-platform/metafactory/): an Intelligent MOM platform built on digital twins and AI
@@ -53,6 +50,7 @@ I have designed and built every layer of manufacturing IT, **from the machines o
 - **Joined at the earliest stage** and **designed the entire architecture alone**
 - **Built both front-end and back-end single-handedly** through prototype release *(Unity 3D modeling outsourced)*
 - Designed the digital twin structure linking equipment and process data to a 3D factory model in real time
+- The solution has been **deployed across dozens of production subsidiaries of "S", a major Korean conglomerate**
 
 ### 🚢 MES for Heavy Industry, Shipbuilding & Apparel `2020 –`
 > Returned to MES development, bringing equipment control experience with me
