@@ -50,7 +50,7 @@ I have designed and built every layer of manufacturing IT, **from the machines o
 - **Joined at the earliest stage** and **designed the entire architecture alone**
 - **Built both front-end and back-end single-handedly** through prototype release *(Unity 3D modeling outsourced)*
 - Designed the digital twin structure linking equipment and process data to a 3D factory model in real time
-- The solution has been **deployed across dozens of production subsidiaries of "S", a major Korean conglomerate**
+- The solution has been **deployed across dozens of production subsidiaries of "S", Korea's largest conglomerate**
 
 ### 🚢 MES for Heavy Industry, Shipbuilding & Apparel `2020 –`
 > Returned to MES development, bringing equipment control experience with me
